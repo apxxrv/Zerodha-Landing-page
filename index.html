@@ -1,34 +1,40 @@
-<div style="display: flex; justify-content: space-between; padding-left: 350px; padding-right: 350px; box-shadow: 2px 1px 2px #eee;">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zerodha landing page · Layout exercise</title>
+  <style>
+    body { margin: 0 auto; padding: 16px; max-width: 1200px; text-align: center; }
+    img { max-width: 100%; height: auto; }
+    header, nav { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; }
+    header { justify-content: space-around; box-shadow: 0 2px 2px #eee; }
+    nav { gap: 16px; padding: 18px 0; font: 16px Arial, sans-serif; color: #666; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<header>
 
-    <img src="logo.svg" width="170" height="25px" style="padding-top: 20px;" />
+    <img src="logo.svg" width="170" alt="Zerodha" />
+    <nav>
+        <a href="https://zerodha.com/open-account/">Sign Up</a>
+        <a href="https://zerodha.com/about/">About</a>
+        <a href="https://zerodha.com/products/">Products</a>
+        <a href="https://zerodha.com/charges/">Pricing</a>
+        <a href="https://support.zerodha.com/">Support</a>
+    </nav>
+</header>
 
-    <div style="display: flex;">
-
-        <div style="padding: 20px; color: #666; cursor: pointer; font-family: Arial, Helvetica, sans-serif;">
-            Sign Up
-        </div>
-        <div style="padding: 20px; color: #666; cursor: pointer; font-family: Arial, Helvetica, sans-serif;">
-            About
-        </div>
-        <div style="padding: 20px; color: #666; cursor: pointer; font-family: Arial, Helvetica, sans-serif;">
-            Products
-        </div>
-        <div style="padding: 20px; color: #666; cursor: pointer; font-family: Arial, Helvetica, sans-serif;">
-            Pricing 
-        </div>
-        <div style="padding: 20px; color: #666; cursor: pointer; font-family: Arial, Helvetica, sans-serif;">
-            Support 
-        </div>
-    </div>
-</div>
-
-<div style="display: flex; justify-content: center; padding-left: 100px; padding-right: 100px; padding-top: 40px;">
-    <img src="photo.png" width="1400" />
+<main>
+<div style="padding-top: 40px;">
+    <img src="photo.png" width="1400" alt="Zerodha investment platform preview" />
 </div>
 
 
 <div style="padding-top: 20px; display: flex; justify-content: center;">
-    <h1 style="font-weight: 500; font-size: 40; font-family: Arial, Helvetica, sans-serif;">
+    <h1 style="font-weight: 500; font-size: 40px; font-family: Arial, Helvetica, sans-serif;">
         Invest in everything 
     </h1>
 </div>
@@ -41,7 +47,9 @@
 
 
 <div style="display: flex; justify-content: center;">
-    <div style="background-color: #387ed1; padding: 10px 30px; color: #fff; cursor: pointer; border-radius: 3px; font-size: 20px; font-family: Arial, Helvetica, sans-serif; ">
-        Sign up now
-    </div>
+    <a href="https://zerodha.com/open-account/" style="background-color: #2866af; padding: 10px 30px; color: #fff; border-radius: 3px; font: 20px Arial, sans-serif;">Sign up on Zerodha</a>
 </div>
+</main>
+<footer><p>Independent layout exercise. Links open the official Zerodha website.</p></footer>
+</body>
+</html>
